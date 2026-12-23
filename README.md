@@ -5,9 +5,6 @@ I’m a Full-Stack Developer passionate about building scalable, fast, and user-
 
 I’ve built 6+ real-world projects including:
 
- ● 📚 ReadFlow — Library Management System
-
- ● 🎙️ VoxInterview AI — AI Voice Interview Platform
 
  ● 🛒 ShopSphere — Multi-Vendor E-Commerce SaaS
 
@@ -47,18 +44,7 @@ I’ve built 6+ real-world projects including:
 
    ----
 
-   **🔹 VoxInterview AI – AI Voice Interview Platform**
-
-   📌 Next.js · Firebase · Gemini AI
-   
-   ✔ Real-time voice interviewing
-   
-   ✔ Transcript analysis
-   
-   ✔ Instant feedback
-   
-   ➡️ GitHub: https://github.com/shraddha524/VoxInterview-AI
-
+ 
 ---
 
   **🔹 ShopSphere – Multi-Vendor E-Commerce SaaS**
@@ -89,17 +75,7 @@ I’ve built 6+ real-world projects including:
 
   ---
 
-  **🔹 FinSight AI – Real-Time Stock Dashboard**
 
-  📌 Next.js · Alpha Vantage API
-  
-  ✔ Live charts
-  
-  ✔ Company insights
-  
-  ✔ Watchlist
-  
-  ➡️ GitHub: https://github.com/shraddha524/FinSight-AI
 
   ---
 
