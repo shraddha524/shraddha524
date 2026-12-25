@@ -1,9 +1,3 @@
-**🌟 Hi, I’m Shraddha — Full-Stack Developer**
-    **💻 React | Next.js | Node.js | Express | PostgreSQL | MongoDB | Redis | AWS**
-
-I’m a Full-Stack Developer passionate about building scalable, fast, and user-focused applications.
-
-I’ve built 6+ real-world projects including:
 
 
  ● 🛒 ShopSphere — Multi-Vendor E-Commerce SaaS
